@@ -1,7 +1,8 @@
 # examensarbete-manim
 
 
-/Users/albertbrostrom/wdir/manim-animations/media/videos/demonstration/1080p60/Demonstration.mp4
+
+https://github.com/user-attachments/assets/00fca2e7-3a3d-40c1-9f02-25c2907ee9a6
 
 
 
