@@ -59,7 +59,6 @@ class CompleteTheSquare(IntroMixin, Scene):
 
         two_rectangles = VGroup(upper_rectangle,right_rectangle).arrange(RIGHT,buff=0.1).next_to(x_squared_shape,buff=1)
 
-        # SQUARE ANIMATIONS
         self.play(x_squared.animate.set_color(color=PRIMARY))
         self.play(Create(x_squared_shape.set(color=PRIMARY)), run_time= 2)
 
@@ -76,8 +75,7 @@ class CompleteTheSquare(IntroMixin, Scene):
         x_squared_label = x_squared.copy()
         self.add(x_squared_label)
         self.play(x_squared_label.animate.move_to(x_squared_shape.get_center()), run_time= 2)
-
-        # RECTANGLE ANIMATIONS
+        
         self.play(four_x.animate.set_color(color=SECONDARY),run_time= 2)
         self.play(Create(four_x_rectangle.set(color=SECONDARY)), run_time= 2)
 
@@ -157,8 +155,7 @@ class CompleteTheSquare(IntroMixin, Scene):
                   TransformMatchingShapes(right_rectangle_brace_label,right_rectangle_new_brace_label),
                   run_time=2
                   )
-
-        # SQUARES ANIMATION
+        
         missing_square_outline = DashedVMobject(Square(1.25,color=ACCENT)).next_to(upper_rectangle,RIGHT)
         self.play(Create(missing_square_outline), run_time= 2)
         left_unit_square_pair = unit_squares[:2]#.set_color(color=SECONDARY)
@@ -312,7 +309,5 @@ class CompleteTheSquare(IntroMixin, Scene):
                   FadeOut(remaining_unit_square_labels),
                   final_constant.animate.set_color(color=BLACK),
                     run_time= 2)
-
-        #self.interactive_embed()
 
         self.wait(2)
